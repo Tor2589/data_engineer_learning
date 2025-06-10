@@ -1,0 +1,26 @@
+1. Learn Programming
+    Python | SQL | Scala
+2. Processing
+    Batch
+     Spark | Hadoop | Flink
+    Stream
+     Spark | Flink | kafka | Akka
+3. Database
+    SQL
+     MySQL | Postgres | Oracle
+    No SQL
+     MongoDB | Cassandra | Redis | Dynamo | Cosmos
+4. Message Queue
+    Kafka | RabbitMQ
+5. Warehouse
+    Snowflake | HIVE | Redshift | Synapse | Big Query
+6. Cloud Computing
+    AWS | AZURE | GCP
+7. Storage
+    S3 | GCS | ADLS | HDFS
+8. Data Lake
+    Databricks | Snowflake
+9. Orchestration (Pipeline)
+    Airflow | Data Factory
+10.Resource Management
+    YARN | MESCS
