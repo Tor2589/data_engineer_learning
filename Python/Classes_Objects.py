@@ -22,7 +22,7 @@ class person:    #Class
         self.name = name #Attributes | Attributes are variables that belong to an object So: name is a parameter, self.name becomes an attribute
         self.age = age
 
-    def greet(self):  #Regular Method
+    def greet(self):  #Regular Method ->  every method is a function, but not every function is a method. [Function:A block of reusable code — defined using def anywhere.] [Method:A function inside a class that takes at least one parameter and is called using an object.]
         print(f"Hello i am {self.name} and my age is {self.age}")
 
 S1 = person("Sagar",24) #Object
