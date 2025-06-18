@@ -93,9 +93,18 @@ p1.show_info()
 # del p1.age delete property (attribute)
 # del p1 delete object
 
+#run class by defining object only. Add method in construtor (init)
+class animal:
+    def __init__(self,name,Type):
+        self.name = name
+        self.Type = Type
+        self.choosenAnimal()
 
+    def choosenAnimal(self):
+        print(f"Your Enterd Animal is {self.name} and it is a {self.Type}")
 
-
+A1 = animal("Alexa","Cat")
+A1.choosenAnimal()
 
 
 
