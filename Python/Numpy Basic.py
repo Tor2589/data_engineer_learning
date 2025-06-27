@@ -8,6 +8,7 @@ print(arr)
 print(arr[1])          # Print index wise
 print(arr[1]+[2])      # Will return value of 3rd index
 print(arr[1]+ arr[2])  # Will sum of the value
+print(arr.size)       # Print size of array
 print(type(arr))
 arr = np.array(("\n",1,2,3,4,5)) #We can also use tuple to create array
 
@@ -33,6 +34,3 @@ print(arr3.ndim)  # Print dimension of array
 arrD = np.array([1,2,3,4,5],ndmin=5)    # ndmin to declare dimension and ndim to check dimension
 print(arrD)
 print(arrD.ndim)
-
-
-
