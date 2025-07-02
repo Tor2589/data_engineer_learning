@@ -48,8 +48,17 @@ print("Random number from choice is : ",x)
 x = random.choice([1,2,3,4,5,6,7,8,9,0], size = (3,5))
 print("Random number from choice is : ",x)
 
+#-------------------------------------------------------------------#
 
+# Data Distribution
 
+from numpy import random as r
+
+x = r.choice([1,2,3,4],p=[0.1,0.3,0.6,0.0], size = 50)   #Sum should be 1 not less nor greater, 0.0 will never occur
+print(x)
+
+x = r.choice([1,2,3,4],p=[0.1,0.3,0.6,0.0], size = (5,10))   #Sum should be 1 not less nor greater, 0.0 will never occur
+print(x)
 
 
 
