@@ -26,6 +26,11 @@ print(a)   # When large data python will give first 5 and last 5 rows only
 print(a.to_string())  # We can use to_string to get all data
 print(pd.options.display.max_rows)
 
+mydata = pd.read_csv('data.csv')
+print(mydata.head(2))   # if we dont pass 2 then by default 5 will be printed
+print(mydata.tail(2))
+print(mydata.info())   # will give details of file
+
 #-------------Dataframes---------------------------------
 dataset = {
     'car' : ['BMW','AUDI','Lambo'],
