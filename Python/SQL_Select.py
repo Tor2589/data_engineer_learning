@@ -53,4 +53,23 @@ df = pd.DataFrame(rows, columns=columns)
 print(df)
 '''
 
+''' Error Handling
+try:
+    mycursor.execute("SELECT * FROM mst_user")
+except sql.Error as e:
+    print("Error occurred:", e)
+'''
+
+'''Parameterized Query Example (Safe INSERT)
+sql_query = "INSERT INTO mst_user (name, age) VALUES (%s, %s)"
+val = ("Sagar", 28)
+mycursor.execute(sql_query, val)
+'''
+
+'''Closing Resources
+mycursor.close()
+mydb.close()
+'''
+
+
 
