@@ -1,0 +1,19 @@
+1.Intro & Setup
+	Spark architecture
+	Installation & running on local mode
+
+2.RDDs (Resilient Distributed Datasets) (for understanding)
+	DataFrames (core of PySpark jobs)
+	Reading/writing CSV, JSON, Parquet
+	Transformations (select, filter, withColumn, etc.)
+	Actions (collect, count, show)
+	Joins, Aggregations, GroupBy
+	Window Functions
+
+3.Spark SQL
+4.UDFs (User Defined Functions)
+5.PySpark with SQL + Pandas comparison
+6.Partitioning & Performance optimization
+7.Connecting with Hive/Parquet
+8.Running on local vs cluster (EMR / Databricks basics)
+
