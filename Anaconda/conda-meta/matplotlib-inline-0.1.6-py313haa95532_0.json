@@ -1,0 +1,51 @@
+{
+  "arch": "x86_64",
+  "build": "py313haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313",
+    "traitlets"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\matplotlib-inline-0.1.6-py313haa95532_0",
+  "files": [
+    "Lib/site-packages/matplotlib_inline-0.1.6.dist-info/INSTALLER",
+    "Lib/site-packages/matplotlib_inline-0.1.6.dist-info/LICENSE",
+    "Lib/site-packages/matplotlib_inline-0.1.6.dist-info/METADATA",
+    "Lib/site-packages/matplotlib_inline-0.1.6.dist-info/RECORD",
+    "Lib/site-packages/matplotlib_inline-0.1.6.dist-info/REQUESTED",
+    "Lib/site-packages/matplotlib_inline-0.1.6.dist-info/WHEEL",
+    "Lib/site-packages/matplotlib_inline-0.1.6.dist-info/direct_url.json",
+    "Lib/site-packages/matplotlib_inline-0.1.6.dist-info/top_level.txt",
+    "Lib/site-packages/matplotlib_inline/__init__.py",
+    "Lib/site-packages/matplotlib_inline/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/matplotlib_inline/__pycache__/backend_inline.cpython-313.pyc",
+    "Lib/site-packages/matplotlib_inline/__pycache__/config.cpython-313.pyc",
+    "Lib/site-packages/matplotlib_inline/backend_inline.py",
+    "Lib/site-packages/matplotlib_inline/config.py"
+  ],
+  "fn": "matplotlib-inline-0.1.6-py313haa95532_0.conda",
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\matplotlib-inline-0.1.6-py313haa95532_0",
+    "type": 1
+  },
+  "md5": "f61571ba96a0cc631a5981a68628bf1a",
+  "name": "matplotlib-inline",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\matplotlib-inline-0.1.6-py313haa95532_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::matplotlib-inline==0.1.6=py313haa95532_0[md5=f61571ba96a0cc631a5981a68628bf1a]",
+  "sha256": "fb25b58618a4bb17c083cc52304dba81a9beaf6cb5bcf53d96fa2991e8fe4405",
+  "size": 20451,
+  "subdir": "win-64",
+  "timestamp": 1732914236000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/matplotlib-inline-0.1.6-py313haa95532_0.conda",
+  "version": "0.1.6"
+}

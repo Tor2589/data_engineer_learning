@@ -1,0 +1,58 @@
+{
+  "arch": "x86_64",
+  "build": "py313h827c3e9_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "lz4-c >=1.9.4,<1.10.0a0",
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313",
+    "vc >=14.2,<15.0a0",
+    "vs2015_runtime >=14.29.30133,<15.0a0"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\lz4-4.3.2-py313h827c3e9_1",
+  "files": [
+    "Lib/site-packages/lz4-4.3.2.dist-info/INSTALLER",
+    "Lib/site-packages/lz4-4.3.2.dist-info/LICENSE",
+    "Lib/site-packages/lz4-4.3.2.dist-info/METADATA",
+    "Lib/site-packages/lz4-4.3.2.dist-info/RECORD",
+    "Lib/site-packages/lz4-4.3.2.dist-info/REQUESTED",
+    "Lib/site-packages/lz4-4.3.2.dist-info/WHEEL",
+    "Lib/site-packages/lz4-4.3.2.dist-info/direct_url.json",
+    "Lib/site-packages/lz4-4.3.2.dist-info/top_level.txt",
+    "Lib/site-packages/lz4/__init__.py",
+    "Lib/site-packages/lz4/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/lz4/__pycache__/version.cpython-313.pyc",
+    "Lib/site-packages/lz4/_version.cp313-win_amd64.pyd",
+    "Lib/site-packages/lz4/block/__init__.py",
+    "Lib/site-packages/lz4/block/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/lz4/block/_block.cp313-win_amd64.pyd",
+    "Lib/site-packages/lz4/frame/__init__.py",
+    "Lib/site-packages/lz4/frame/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/lz4/frame/_frame.cp313-win_amd64.pyd",
+    "Lib/site-packages/lz4/version.py"
+  ],
+  "fn": "lz4-4.3.2-py313h827c3e9_1.conda",
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\lz4-4.3.2-py313h827c3e9_1",
+    "type": 1
+  },
+  "md5": "9709ad710fd7a28bdab2ef0b91f408cf",
+  "name": "lz4",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\lz4-4.3.2-py313h827c3e9_1.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::lz4==4.3.2=py313h827c3e9_1[md5=9709ad710fd7a28bdab2ef0b91f408cf]",
+  "sha256": "1763e44779f14e22e28c2f57fbeb20e93ff56efe61012c38957f64167a85fb86",
+  "size": 95576,
+  "subdir": "win-64",
+  "timestamp": 1736370375000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/lz4-4.3.2-py313h827c3e9_1.conda",
+  "version": "4.3.2"
+}

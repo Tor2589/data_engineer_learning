@@ -1,0 +1,63 @@
+{
+  "arch": "x86_64",
+  "build": "py313h827c3e9_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313",
+    "vc >=14.2,<15.0a0",
+    "vs2015_runtime >=14.29.30133,<15.0a0"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\wrapt-1.17.0-py313h827c3e9_0",
+  "files": [
+    "Lib/site-packages/wrapt-1.17.0.dist-info/INSTALLER",
+    "Lib/site-packages/wrapt-1.17.0.dist-info/LICENSE",
+    "Lib/site-packages/wrapt-1.17.0.dist-info/METADATA",
+    "Lib/site-packages/wrapt-1.17.0.dist-info/RECORD",
+    "Lib/site-packages/wrapt-1.17.0.dist-info/REQUESTED",
+    "Lib/site-packages/wrapt-1.17.0.dist-info/WHEEL",
+    "Lib/site-packages/wrapt-1.17.0.dist-info/direct_url.json",
+    "Lib/site-packages/wrapt-1.17.0.dist-info/top_level.txt",
+    "Lib/site-packages/wrapt/__init__.py",
+    "Lib/site-packages/wrapt/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/wrapt/__pycache__/__wrapt__.cpython-313.pyc",
+    "Lib/site-packages/wrapt/__pycache__/arguments.cpython-313.pyc",
+    "Lib/site-packages/wrapt/__pycache__/decorators.cpython-313.pyc",
+    "Lib/site-packages/wrapt/__pycache__/importer.cpython-313.pyc",
+    "Lib/site-packages/wrapt/__pycache__/patches.cpython-313.pyc",
+    "Lib/site-packages/wrapt/__pycache__/weakrefs.cpython-313.pyc",
+    "Lib/site-packages/wrapt/__pycache__/wrappers.cpython-313.pyc",
+    "Lib/site-packages/wrapt/__wrapt__.py",
+    "Lib/site-packages/wrapt/_wrappers.cp313-win_amd64.pyd",
+    "Lib/site-packages/wrapt/arguments.py",
+    "Lib/site-packages/wrapt/decorators.py",
+    "Lib/site-packages/wrapt/importer.py",
+    "Lib/site-packages/wrapt/patches.py",
+    "Lib/site-packages/wrapt/weakrefs.py",
+    "Lib/site-packages/wrapt/wrappers.py"
+  ],
+  "fn": "wrapt-1.17.0-py313h827c3e9_0.conda",
+  "license": "BSD-2-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\wrapt-1.17.0-py313h827c3e9_0",
+    "type": 1
+  },
+  "md5": "280ad1ae053ab8dee8a864e78ddf501d",
+  "name": "wrapt",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\wrapt-1.17.0-py313h827c3e9_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::wrapt==1.17.0=py313h827c3e9_0[md5=280ad1ae053ab8dee8a864e78ddf501d]",
+  "sha256": "bb5df055aa57eb6b5f9d90cfe6d13c40c6437f4da0bf3611188e8380cceeab3d",
+  "size": 70322,
+  "subdir": "win-64",
+  "timestamp": 1736543533000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/wrapt-1.17.0-py313h827c3e9_0.conda",
+  "version": "1.17.0"
+}

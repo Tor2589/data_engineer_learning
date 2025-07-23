@@ -1,0 +1,37 @@
+{
+  "arch": "x86_64",
+  "build": "py313haa95532_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\zope-1.0-py313haa95532_1",
+  "files": [
+    "Lib/site-packages/zope/__init__.py",
+    "Lib/site-packages/zope/__pycache__/__init__.cpython-313.pyc"
+  ],
+  "fn": "zope-1.0-py313haa95532_1.conda",
+  "license": "BSD",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\zope-1.0-py313haa95532_1",
+    "type": 1
+  },
+  "md5": "35fa3e33567ad66227eb7eac0317dbce",
+  "name": "zope",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\zope-1.0-py313haa95532_1.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::zope==1.0=py313haa95532_1[md5=35fa3e33567ad66227eb7eac0317dbce]",
+  "sha256": "ba7ab460c81281c968475d200b4e4b3c812bf7218920f4fbd9b56674463d906e",
+  "size": 5745,
+  "subdir": "win-64",
+  "timestamp": 1729052510000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/zope-1.0-py313haa95532_1.conda",
+  "version": "1.0"
+}

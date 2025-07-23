@@ -1,0 +1,58 @@
+{
+  "arch": "x86_64",
+  "build": "py313haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "attrs >=19.1.0",
+    "cryptography",
+    "pyasn1",
+    "pyasn1-modules",
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\service_identity-24.2.0-py313haa95532_0",
+  "files": [
+    "Lib/site-packages/service_identity-24.2.0.dist-info/INSTALLER",
+    "Lib/site-packages/service_identity-24.2.0.dist-info/METADATA",
+    "Lib/site-packages/service_identity-24.2.0.dist-info/RECORD",
+    "Lib/site-packages/service_identity-24.2.0.dist-info/REQUESTED",
+    "Lib/site-packages/service_identity-24.2.0.dist-info/WHEEL",
+    "Lib/site-packages/service_identity-24.2.0.dist-info/direct_url.json",
+    "Lib/site-packages/service_identity-24.2.0.dist-info/licenses/LICENSE",
+    "Lib/site-packages/service_identity/__init__.py",
+    "Lib/site-packages/service_identity/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/service_identity/__pycache__/cryptography.cpython-313.pyc",
+    "Lib/site-packages/service_identity/__pycache__/exceptions.cpython-313.pyc",
+    "Lib/site-packages/service_identity/__pycache__/hazmat.cpython-313.pyc",
+    "Lib/site-packages/service_identity/__pycache__/pyopenssl.cpython-313.pyc",
+    "Lib/site-packages/service_identity/cryptography.py",
+    "Lib/site-packages/service_identity/exceptions.py",
+    "Lib/site-packages/service_identity/hazmat.py",
+    "Lib/site-packages/service_identity/py.typed",
+    "Lib/site-packages/service_identity/pyopenssl.py"
+  ],
+  "fn": "service_identity-24.2.0-py313haa95532_0.conda",
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\service_identity-24.2.0-py313haa95532_0",
+    "type": 1
+  },
+  "md5": "b57a7d79b4ed18ff6ef42ce223d93678",
+  "name": "service_identity",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\service_identity-24.2.0-py313haa95532_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::service_identity==24.2.0=py313haa95532_0[md5=b57a7d79b4ed18ff6ef42ce223d93678]",
+  "sha256": "a607b89606177868b372e4731d57354ca04ca272e9756ec34ae8d8114250c249",
+  "size": 39371,
+  "subdir": "win-64",
+  "timestamp": 1749715282000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/service_identity-24.2.0-py313haa95532_0.conda",
+  "version": "24.2.0"
+}

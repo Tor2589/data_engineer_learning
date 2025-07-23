@@ -1,0 +1,56 @@
+{
+  "arch": "x86_64",
+  "build": "py313haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\astropy-iers-data-0.2025.1.13.0.34.51-py313haa95532_0",
+  "files": [
+    "Lib/site-packages/astropy_iers_data-0.2025.1.13.0.34.51.dist-info/INSTALLER",
+    "Lib/site-packages/astropy_iers_data-0.2025.1.13.0.34.51.dist-info/LICENSE.rst",
+    "Lib/site-packages/astropy_iers_data-0.2025.1.13.0.34.51.dist-info/METADATA",
+    "Lib/site-packages/astropy_iers_data-0.2025.1.13.0.34.51.dist-info/RECORD",
+    "Lib/site-packages/astropy_iers_data-0.2025.1.13.0.34.51.dist-info/REQUESTED",
+    "Lib/site-packages/astropy_iers_data-0.2025.1.13.0.34.51.dist-info/WHEEL",
+    "Lib/site-packages/astropy_iers_data-0.2025.1.13.0.34.51.dist-info/direct_url.json",
+    "Lib/site-packages/astropy_iers_data-0.2025.1.13.0.34.51.dist-info/top_level.txt",
+    "Lib/site-packages/astropy_iers_data/__init__.py",
+    "Lib/site-packages/astropy_iers_data/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/astropy_iers_data/__pycache__/_version.cpython-313.pyc",
+    "Lib/site-packages/astropy_iers_data/_version.py",
+    "Lib/site-packages/astropy_iers_data/data/Leap_Second.dat",
+    "Lib/site-packages/astropy_iers_data/data/README.rst",
+    "Lib/site-packages/astropy_iers_data/data/ReadMe.eopc04",
+    "Lib/site-packages/astropy_iers_data/data/ReadMe.finals2000A",
+    "Lib/site-packages/astropy_iers_data/data/eopc04.1962-now",
+    "Lib/site-packages/astropy_iers_data/data/finals2000A.all",
+    "Lib/site-packages/astropy_iers_data/tests/__init__.py",
+    "Lib/site-packages/astropy_iers_data/tests/__pycache__/__init__.cpython-313.pyc"
+  ],
+  "fn": "astropy-iers-data-0.2025.1.13.0.34.51-py313haa95532_0.conda",
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\astropy-iers-data-0.2025.1.13.0.34.51-py313haa95532_0",
+    "type": 1
+  },
+  "md5": "a2d1c4273dec0938d8b6a9ab917ce2e8",
+  "name": "astropy-iers-data",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\astropy-iers-data-0.2025.1.13.0.34.51-py313haa95532_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::astropy-iers-data==0.2025.1.13.0.34.51=py313haa95532_0[md5=a2d1c4273dec0938d8b6a9ab917ce2e8]",
+  "sha256": "0fa9a93331f8819914703904c66ac0ae04308dd99d3ac3a831a222fa65b349a3",
+  "size": 1733142,
+  "subdir": "win-64",
+  "timestamp": 1737137853000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/astropy-iers-data-0.2025.1.13.0.34.51-py313haa95532_0.conda",
+  "version": "0.2025.1.13.0.34.51"
+}

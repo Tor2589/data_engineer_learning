@@ -1,0 +1,137 @@
+{
+  "paths": [
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels-2.5.2.dist-info/INSTALLER",
+      "path_type": "hardlink",
+      "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+      "size_in_bytes": 5
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels-2.5.2.dist-info/LICENSE",
+      "path_type": "hardlink",
+      "sha256": "704c3ddca05dc980400f7cd6a945475522e45f4a9b6a6d61d3fffc553c424665",
+      "size_in_bytes": 1508
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels-2.5.2.dist-info/METADATA",
+      "path_type": "hardlink",
+      "sha256": "4a91dc58de322074c4ae828a25b496047842051a3783f9d00d6cdff92ea02052",
+      "size_in_bytes": 11456
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels-2.5.2.dist-info/RECORD",
+      "path_type": "hardlink",
+      "sha256": "430907422720f31839ec61c28a0d699aedeb3d8d03cbe47edcd1143c905bcd5f",
+      "size_in_bytes": 1583
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels-2.5.2.dist-info/REQUESTED",
+      "path_type": "hardlink",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_in_bytes": 0
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels-2.5.2.dist-info/WHEEL",
+      "path_type": "hardlink",
+      "sha256": "227f454cdc5e3fad0a9d3906c3bc24ea624f61dfdd4128c46665dd05d30223ef",
+      "size_in_bytes": 91
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels-2.5.2.dist-info/direct_url.json",
+      "path_type": "hardlink",
+      "sha256": "889d4e7fc3a4b818c6e754792644c25f0babde940922c4bb573d4cddcd8e928f",
+      "size_in_bytes": 96
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels-2.5.2.dist-info/top_level.txt",
+      "path_type": "hardlink",
+      "sha256": "3469c1d14758e1cd116c78a613017324a14dde222eb2b41e602f64ab4e681ad6",
+      "size_in_bytes": 17
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels/__init__.py",
+      "path_type": "hardlink",
+      "sha256": "02ed2912d76172f1f03a2469093ee175554bd18ffa0d8fcd7182266afde96dab",
+      "size_in_bytes": 131
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels/__main__.py",
+      "path_type": "hardlink",
+      "sha256": "bab7f8d98581da01f8149420aa542917c8f5fb79a5bb7d070f05067fa8aba600",
+      "size_in_bytes": 233
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels/__pycache__/__init__.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "2f81d89812a0b0c6a7faf3d3ed859a1d48cc2f36c918d0df2858b6f6f2b0a7cc",
+      "size_in_bytes": 329
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels/__pycache__/__main__.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "d8c75845c416b38a76c6382c7399a55e400775462f055590e0b16ba4a456562b",
+      "size_in_bytes": 426
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels/__pycache__/_version.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "d6778715c22b57276807c24eb9a60e4041a2f3f4a6974530bdca60ae5a6c9c0e",
+      "size_in_bytes": 533
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels/__pycache__/install.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "72a1c2bf19624742a28b0c64ddb616c313fd62759ab1dba40fa80d72826b8d39",
+      "size_in_bytes": 10994
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels/__pycache__/manager.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "0827da55f49f77ab04ee0b85315251b5f717dce593fac0d40e515f757d9517a6",
+      "size_in_bytes": 22309
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels/__pycache__/runner.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "2bc7df3c99479a2d16b6fc7a8b5313384460c44d8e9ac83b5ede6a8e69ffebc7",
+      "size_in_bytes": 2184
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels/_version.py",
+      "path_type": "hardlink",
+      "sha256": "a7fae719bdb6b86b7e3fd87d49a0db93a7e8455c733c5270088d9bd31fcf5faa",
+      "size_in_bytes": 518
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels/install.py",
+      "path_type": "hardlink",
+      "sha256": "cfe6854b881136e9c1630adb5f5982bcfc7c6bf1a294a49d55c85de9a168620d",
+      "size_in_bytes": 9208
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels/manager.py",
+      "path_type": "hardlink",
+      "sha256": "d019afec081176971a30161313945bd693994375866e30205867f604a9c2aa99",
+      "size_in_bytes": 20072
+    },
+    {
+      "_path": "Lib/site-packages/nb_conda_kernels/runner.py",
+      "path_type": "hardlink",
+      "sha256": "e8135cfae1c36165a7d97d57a2399fdf01ef8831da73096ad9c1d1dd2ca43cba",
+      "size_in_bytes": 1429
+    },
+    {
+      "_path": "Scripts/.nb_conda_kernels-post-link.bat",
+      "path_type": "hardlink",
+      "sha256": "0d5f3965ad1dbacdafc32cc3bd3fbd9ccbdbec157e2ea099df3fbdd3dc3834cf",
+      "size_in_bytes": 246
+    },
+    {
+      "_path": "Scripts/.nb_conda_kernels-pre-unlink.bat",
+      "path_type": "hardlink",
+      "sha256": "efb8e190e59e04b09386455c590ae6724cd4141f9aed649eb7277eb6cd2ff8cf",
+      "size_in_bytes": 247
+    }
+  ],
+  "paths_version": 1
+}

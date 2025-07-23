@@ -1,0 +1,53 @@
+{
+  "arch": "x86_64",
+  "build": "py313haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313",
+    "uc-micro-py >=1.0.1,<2.0.0"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\linkify-it-py-2.0.0-py313haa95532_0",
+  "files": [
+    "Lib/site-packages/linkify_it/__init__.py",
+    "Lib/site-packages/linkify_it/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/linkify_it/__pycache__/main.cpython-313.pyc",
+    "Lib/site-packages/linkify_it/__pycache__/tlds.cpython-313.pyc",
+    "Lib/site-packages/linkify_it/__pycache__/ucre.cpython-313.pyc",
+    "Lib/site-packages/linkify_it/main.py",
+    "Lib/site-packages/linkify_it/tlds.py",
+    "Lib/site-packages/linkify_it/ucre.py",
+    "Lib/site-packages/linkify_it_py-2.0.0.dist-info/INSTALLER",
+    "Lib/site-packages/linkify_it_py-2.0.0.dist-info/LICENSE",
+    "Lib/site-packages/linkify_it_py-2.0.0.dist-info/METADATA",
+    "Lib/site-packages/linkify_it_py-2.0.0.dist-info/RECORD",
+    "Lib/site-packages/linkify_it_py-2.0.0.dist-info/REQUESTED",
+    "Lib/site-packages/linkify_it_py-2.0.0.dist-info/WHEEL",
+    "Lib/site-packages/linkify_it_py-2.0.0.dist-info/direct_url.json",
+    "Lib/site-packages/linkify_it_py-2.0.0.dist-info/top_level.txt"
+  ],
+  "fn": "linkify-it-py-2.0.0-py313haa95532_0.conda",
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\linkify-it-py-2.0.0-py313haa95532_0",
+    "type": 1
+  },
+  "md5": "a8fd70736fb5af8673211827a375b395",
+  "name": "linkify-it-py",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\linkify-it-py-2.0.0-py313haa95532_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::linkify-it-py==2.0.0=py313haa95532_0[md5=a8fd70736fb5af8673211827a375b395]",
+  "sha256": "0be99f911f43c1aba1c99b20ca939390dc0fb1e68e7f6216ca8a2b3724937376",
+  "size": 40953,
+  "subdir": "win-64",
+  "timestamp": 1729048820000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/linkify-it-py-2.0.0-py313haa95532_0.conda",
+  "version": "2.0.0"
+}

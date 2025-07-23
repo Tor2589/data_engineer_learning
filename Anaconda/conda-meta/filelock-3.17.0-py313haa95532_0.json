@@ -1,0 +1,62 @@
+{
+  "arch": "x86_64",
+  "build": "py313haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\filelock-3.17.0-py313haa95532_0",
+  "files": [
+    "Lib/site-packages/filelock-3.17.0.dist-info/INSTALLER",
+    "Lib/site-packages/filelock-3.17.0.dist-info/METADATA",
+    "Lib/site-packages/filelock-3.17.0.dist-info/RECORD",
+    "Lib/site-packages/filelock-3.17.0.dist-info/REQUESTED",
+    "Lib/site-packages/filelock-3.17.0.dist-info/WHEEL",
+    "Lib/site-packages/filelock-3.17.0.dist-info/direct_url.json",
+    "Lib/site-packages/filelock-3.17.0.dist-info/licenses/LICENSE",
+    "Lib/site-packages/filelock/__init__.py",
+    "Lib/site-packages/filelock/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/filelock/__pycache__/_api.cpython-313.pyc",
+    "Lib/site-packages/filelock/__pycache__/_error.cpython-313.pyc",
+    "Lib/site-packages/filelock/__pycache__/_soft.cpython-313.pyc",
+    "Lib/site-packages/filelock/__pycache__/_unix.cpython-313.pyc",
+    "Lib/site-packages/filelock/__pycache__/_util.cpython-313.pyc",
+    "Lib/site-packages/filelock/__pycache__/_windows.cpython-313.pyc",
+    "Lib/site-packages/filelock/__pycache__/asyncio.cpython-313.pyc",
+    "Lib/site-packages/filelock/__pycache__/version.cpython-313.pyc",
+    "Lib/site-packages/filelock/_api.py",
+    "Lib/site-packages/filelock/_error.py",
+    "Lib/site-packages/filelock/_soft.py",
+    "Lib/site-packages/filelock/_unix.py",
+    "Lib/site-packages/filelock/_util.py",
+    "Lib/site-packages/filelock/_windows.py",
+    "Lib/site-packages/filelock/asyncio.py",
+    "Lib/site-packages/filelock/py.typed",
+    "Lib/site-packages/filelock/version.py"
+  ],
+  "fn": "filelock-3.17.0-py313haa95532_0.conda",
+  "license": "Unlicense",
+  "license_family": "Public-Domain",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\filelock-3.17.0-py313haa95532_0",
+    "type": 1
+  },
+  "md5": "184c705f554aed6cfd2ab0b7f734cd73",
+  "name": "filelock",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\filelock-3.17.0-py313haa95532_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::filelock==3.17.0=py313haa95532_0[md5=184c705f554aed6cfd2ab0b7f734cd73]",
+  "sha256": "c4eb76a3180a1d7343e1b148537f5d919af60bfb346c2481546c3039c4beff35",
+  "size": 39192,
+  "subdir": "win-64",
+  "timestamp": 1744281972000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/filelock-3.17.0-py313haa95532_0.conda",
+  "version": "3.17.0"
+}

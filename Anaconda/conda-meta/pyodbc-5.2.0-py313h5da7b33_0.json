@@ -1,0 +1,48 @@
+{
+  "arch": "x86_64",
+  "build": "py313h5da7b33_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313",
+    "vc >=14.2,<15.0a0",
+    "vs2015_runtime >=14.29.30133,<15.0a0"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\pyodbc-5.2.0-py313h5da7b33_0",
+  "files": [
+    "Lib/site-packages/pyodbc-5.2.0.dist-info/INSTALLER",
+    "Lib/site-packages/pyodbc-5.2.0.dist-info/LICENSE.txt",
+    "Lib/site-packages/pyodbc-5.2.0.dist-info/METADATA",
+    "Lib/site-packages/pyodbc-5.2.0.dist-info/RECORD",
+    "Lib/site-packages/pyodbc-5.2.0.dist-info/REQUESTED",
+    "Lib/site-packages/pyodbc-5.2.0.dist-info/WHEEL",
+    "Lib/site-packages/pyodbc-5.2.0.dist-info/direct_url.json",
+    "Lib/site-packages/pyodbc-5.2.0.dist-info/top_level.txt",
+    "Lib/site-packages/pyodbc.cp313-win_amd64.pyd",
+    "Lib/site-packages/pyodbc.pyi"
+  ],
+  "fn": "pyodbc-5.2.0-py313h5da7b33_0.conda",
+  "license": "MIT-0",
+  "license_family": "MIT",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\pyodbc-5.2.0-py313h5da7b33_0",
+    "type": 1
+  },
+  "md5": "9690814e62a101e590b4308dec491b7c",
+  "name": "pyodbc",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\pyodbc-5.2.0-py313h5da7b33_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::pyodbc==5.2.0=py313h5da7b33_0[md5=9690814e62a101e590b4308dec491b7c]",
+  "sha256": "4c16d3c1106f6f0f5724c1121bfa420bcf6e77425778ebf9759e23c33b13a43f",
+  "size": 77728,
+  "subdir": "win-64",
+  "timestamp": 1737479909000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/pyodbc-5.2.0-py313h5da7b33_0.conda",
+  "version": "5.2.0"
+}

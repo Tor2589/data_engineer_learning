@@ -1,0 +1,9 @@
+libdir=D:/SagarDE/data_engineer_learning/Anaconda/Library/lib
+includedir=D:/SagarDE/data_engineer_learning/Anaconda/Library/include
+
+Name: libsolvext
+Description: Library for reading repositories
+Version: 0.7.30
+Requires: libsolv
+Libs: -L${libdir} -lsolvext
+Cflags: -I${includedir}

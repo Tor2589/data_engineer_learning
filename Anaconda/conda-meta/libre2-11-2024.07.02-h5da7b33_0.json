@@ -1,0 +1,41 @@
+{
+  "arch": "x86_64",
+  "build": "h5da7b33_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [
+    "re2 2024-07-02 *_0"
+  ],
+  "depends": [
+    "libabseil * cxx17*",
+    "libabseil >=20250127.0,<20250127.1.0a0",
+    "vc >=14.2,<15.0a0",
+    "vs2015_runtime >=14.29.30133,<15.0a0"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\libre2-11-2024.07.02-h5da7b33_0",
+  "files": [
+    "Library/bin/re2.dll"
+  ],
+  "fn": "libre2-11-2024.07.02-h5da7b33_0.conda",
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\libre2-11-2024.07.02-h5da7b33_0",
+    "type": 1
+  },
+  "md5": "80a7c284389432a678edba91ff3a8889",
+  "name": "libre2-11",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\libre2-11-2024.07.02-h5da7b33_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::libre2-11==2024.07.02=h5da7b33_0[md5=80a7c284389432a678edba91ff3a8889]",
+  "sha256": "9dbc2f6593191a74c8bd40031b9f793ea62d598c57b81be79c039ef0d69f4fcf",
+  "size": 307202,
+  "subdir": "win-64",
+  "timestamp": 1742313442000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/libre2-11-2024.07.02-h5da7b33_0.conda",
+  "version": "2024.07.02"
+}

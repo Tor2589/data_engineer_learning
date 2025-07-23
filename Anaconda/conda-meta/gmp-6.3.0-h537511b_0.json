@@ -1,0 +1,83 @@
+{
+  "arch": "x86_64",
+  "build": "h537511b_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [
+    "mpir <0.0a0"
+  ],
+  "depends": [
+    "vc >=14.2,<15.0a0",
+    "vs2015_runtime >=14.29.30133,<15.0a0"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\gmp-6.3.0-h537511b_0",
+  "files": [
+    "Library/bin/gmp.dll",
+    "Library/bin/gmpxx.dll",
+    "Library/bin/libgmp-10.dll",
+    "Library/bin/libgmp.dll",
+    "Library/bin/libgmpxx-4.dll",
+    "Library/bin/libgmpxx.dll",
+    "Library/include/gmp.h",
+    "Library/include/gmpxx.h",
+    "Library/lib/cmake/gmp/GMPConfig.cmake",
+    "Library/lib/cmake/gmp/GMPConfigVersion.cmake",
+    "Library/lib/cmake/gmp/libgmp-release.cmake",
+    "Library/lib/cmake/gmp/libgmp.cmake",
+    "Library/lib/cmake/gmpxx/GMPXXConfig.cmake",
+    "Library/lib/cmake/gmpxx/GMPXXConfigVersion.cmake",
+    "Library/lib/cmake/gmpxx/libgmpxx-release.cmake",
+    "Library/lib/cmake/gmpxx/libgmpxx.cmake",
+    "Library/lib/gmp.lib",
+    "Library/lib/gmpxx.lib",
+    "Library/lib/libgmp-10.lib",
+    "Library/lib/libgmp.dll.a",
+    "Library/lib/libgmp.lib",
+    "Library/lib/libgmpxx-4.lib",
+    "Library/lib/libgmpxx.dll.a",
+    "Library/lib/libgmpxx.lib",
+    "Library/lib/pkgconfig/gmp.pc",
+    "Library/lib/pkgconfig/gmpxx.pc"
+  ],
+  "fn": "gmp-6.3.0-h537511b_0.conda",
+  "license": "GPL-2.0-or-later AND LGPL-3.0-or-later",
+  "license_family": "GPL",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\gmp-6.3.0-h537511b_0",
+    "type": 1
+  },
+  "md5": "8207bb8dd60f9379555d2a80e782b0de",
+  "name": "gmp",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\gmp-6.3.0-h537511b_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Library/lib/pkgconfig/gmp.pc",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "prefix_placeholder": "C:\\b\\abs_8fhvbgk4fm\\croot\\gmp_1737992045488\\_h_env",
+        "sha256": "3250d3486ea348351ae189b80a9a064228809123c82206cf6e1b2dde9667b1e0",
+        "sha256_in_prefix": "b814a24fbb92d1ccf7eaba510fe8e28328cd398f92260ecddfe7052a7ea75f50",
+        "size_in_bytes": 420
+      },
+      {
+        "_path": "Library/lib/pkgconfig/gmpxx.pc",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "prefix_placeholder": "C:\\b\\abs_8fhvbgk4fm\\croot\\gmp_1737992045488\\_h_env",
+        "sha256": "71a72265eb2d862e19d1d212b52cd60ba8198fc26238a8efb17c5923fae75ed4",
+        "sha256_in_prefix": "97cdbdda5273c2ad4adfb46c9ff341212269bc0b35141a3fc9a71d184a06c062",
+        "size_in_bytes": 456
+      }
+    ],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::gmp==6.3.0=h537511b_0[md5=8207bb8dd60f9379555d2a80e782b0de]",
+  "sha256": "78bba2666f88d6ff2091bb6ff5155f425d1f4090c636d7284dd88b97097e70ae",
+  "size": 337814,
+  "subdir": "win-64",
+  "timestamp": 1737992339000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/gmp-6.3.0-h537511b_0.conda",
+  "version": "6.3.0"
+}

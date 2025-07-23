@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "name": "tmp/project/bar.txt",
+      "description": null,
+      "writtenby": "e761da58-732e-4943-af40-5d4caba41bfe",
+      "type": "file",
+      "size": 1048576,
+      "etag": "\"b6d81b360a5672d80c27430f39153e2c\"",
+      "last_modified": "2024-05-23T14:11:56.555521",
+      "file_version_id": "d6a4d52e-be82-4336-bebf-f68051ce63c4",
+      "url": "https://nucleus-latest.anacondaconnect.com/api/projects/175bb011-b88b-4e04-b812-f0c2893aca05/files/tmp/project/bar.txt?version=d6a4d52e-be82-4336-bebf-f68051ce63c4",
+      "signed_url": "https://anaconda-cloud-dev-us-east-1-projects.s3.amazonaws.com/175bb011-b88b-4e04-b812-f0c2893aca05/tmp/project/bar.txt/d6a4d52e-be82-4336-bebf-f68051ce63c4?AWSAccessKeyId=ASIA3ZWAJ6QQ2IR73PW2&Signature=tipMLkj1bG3Yp3tAs8fMXf8%2Bxig%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIQCnZKFE3wi1LbAP84YsZu7gELWG%2F8RblPlAJ%2BQhCru%2BygIgMAAeLPkFlLPsY75lrp%2FeJN1tvt0kNMO%2BdWTbm1pQnicq%2FgQIERAEGgw4MTEwNzgzODI2MjUiDGMi99DXahnR0fprdyrbBOfy4lXobewZa47F6piFv5kS21Duf8gkOqSuof2LzPtIw0Ct1EpT%2BcEyPLm7htZ6hvF9%2FRxZaiLFtKBldXPZDF4og7xrB7NCVtmm0cpQMrYOJVJQTfgPuUgcHj%2BqvxKKiEqj1hA8%2FDL1q1w7wRqwXbDExri%2F8oHmFdUQjC0IppmS%2FsZ1ro456f61Q0LfPDtVo0OZeGR%2BN6R9656Pn6Zg7Gfq4h0HmNjlq5DzlelXRZ2Lhjyvp4tIwoi%2BA6UCJZFYsNV89ASHubYYwHdbjtNL94WZEmaYutq1ZZkE9SMnSFfX9OQrg9b9pToaqEDgNYAUOMsJB8wiG2vDOsbEEPu2IkUWON9Q5w2VpqSAkd4mCxg4%2Bio8dEoPYZiUPlFF1l800vhl8MD0MGKBVK5Bgf7cu2nryN3etdxmrWaSUPVVnsBncdhlfcUsNgDbsWB14eZiOeKAul3upSN084ZTGQrkPvOl2XI7n4lab8Jv2ao7x7Ky7VL7KX3y7TBevRwG%2FSnXYQrsVT92ikLgo65Isuax951noIekVubHHp4Lg6KO4Sc1i5OBW9MgaUjti%2F72BL817ROs3AuKvw13%2F%2BLt4VsZuZwOQdglcWaWJCGumagdG51Pwc2MuHPwEiiBQmZd42kFeCrmAeLPOr6D3aikhzEzfowB6S3o7Agjd1pW9ueTpxLPsZU8usEdBoMsYid3S1odqB1k7zwFajtQwRmFw9fhNZjZkfo9E7MZnHaOvQaM5a4ku4oJfb5CT816%2BpfsGghzqy2rTOxYCDGaiG0xpxU6bjvfcSbE%2BWVM5v89aDCfwNuyBjqaAaTORNzVWvPWdTa9B3cIZNrS3sXrus94%2Br9Pk4KYVF6u2Uiupwad7RCG8wjA%2BSjFxCo7d4fYoEg1PfSh%2BdBfWy540XYWu3BNJeBs%2FaS8hb%2F9KihP3wAAQWAmz%2FlmmQYOLoZpyTYHnhUA98gR83n%2F3zOPZI0IRzo%2BfZLqodbcoy25HRQTp%2FGS6tRMpGyKrndJCmqmE%2BF5ao2lyo8%3D&Expires=1716973103",
+      "metadata": {},
+      "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05",
+      "deleted": false,
+      "pending": false
+    },
+    {
+      "name": "tmp/project/foo.txt",
+      "description": null,
+      "writtenby": "e761da58-732e-4943-af40-5d4caba41bfe",
+      "type": "file",
+      "size": 10485760,
+      "etag": "\"f1c9645dbc14efddc7d8a322685f26eb\"",
+      "last_modified": "2024-05-23T14:11:57.921978",
+      "file_version_id": "2bba14a2-5753-4efe-b349-dbf5ef91972a",
+      "url": "https://nucleus-latest.anacondaconnect.com/api/projects/175bb011-b88b-4e04-b812-f0c2893aca05/files/tmp/project/foo.txt?version=2bba14a2-5753-4efe-b349-dbf5ef91972a",
+      "signed_url": "https://anaconda-cloud-dev-us-east-1-projects.s3.amazonaws.com/175bb011-b88b-4e04-b812-f0c2893aca05/tmp/project/foo.txt/2bba14a2-5753-4efe-b349-dbf5ef91972a?AWSAccessKeyId=ASIA3ZWAJ6QQ2IR73PW2&Signature=nVh46Qdnkq1h6H0F%2B%2FNEzdlxvAY%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIQCnZKFE3wi1LbAP84YsZu7gELWG%2F8RblPlAJ%2BQhCru%2BygIgMAAeLPkFlLPsY75lrp%2FeJN1tvt0kNMO%2BdWTbm1pQnicq%2FgQIERAEGgw4MTEwNzgzODI2MjUiDGMi99DXahnR0fprdyrbBOfy4lXobewZa47F6piFv5kS21Duf8gkOqSuof2LzPtIw0Ct1EpT%2BcEyPLm7htZ6hvF9%2FRxZaiLFtKBldXPZDF4og7xrB7NCVtmm0cpQMrYOJVJQTfgPuUgcHj%2BqvxKKiEqj1hA8%2FDL1q1w7wRqwXbDExri%2F8oHmFdUQjC0IppmS%2FsZ1ro456f61Q0LfPDtVo0OZeGR%2BN6R9656Pn6Zg7Gfq4h0HmNjlq5DzlelXRZ2Lhjyvp4tIwoi%2BA6UCJZFYsNV89ASHubYYwHdbjtNL94WZEmaYutq1ZZkE9SMnSFfX9OQrg9b9pToaqEDgNYAUOMsJB8wiG2vDOsbEEPu2IkUWON9Q5w2VpqSAkd4mCxg4%2Bio8dEoPYZiUPlFF1l800vhl8MD0MGKBVK5Bgf7cu2nryN3etdxmrWaSUPVVnsBncdhlfcUsNgDbsWB14eZiOeKAul3upSN084ZTGQrkPvOl2XI7n4lab8Jv2ao7x7Ky7VL7KX3y7TBevRwG%2FSnXYQrsVT92ikLgo65Isuax951noIekVubHHp4Lg6KO4Sc1i5OBW9MgaUjti%2F72BL817ROs3AuKvw13%2F%2BLt4VsZuZwOQdglcWaWJCGumagdG51Pwc2MuHPwEiiBQmZd42kFeCrmAeLPOr6D3aikhzEzfowB6S3o7Agjd1pW9ueTpxLPsZU8usEdBoMsYid3S1odqB1k7zwFajtQwRmFw9fhNZjZkfo9E7MZnHaOvQaM5a4ku4oJfb5CT816%2BpfsGghzqy2rTOxYCDGaiG0xpxU6bjvfcSbE%2BWVM5v89aDCfwNuyBjqaAaTORNzVWvPWdTa9B3cIZNrS3sXrus94%2Br9Pk4KYVF6u2Uiupwad7RCG8wjA%2BSjFxCo7d4fYoEg1PfSh%2BdBfWy540XYWu3BNJeBs%2FaS8hb%2F9KihP3wAAQWAmz%2FlmmQYOLoZpyTYHnhUA98gR83n%2F3zOPZI0IRzo%2BfZLqodbcoy25HRQTp%2FGS6tRMpGyKrndJCmqmE%2BF5ao2lyo8%3D&Expires=1716973103",
+      "metadata": {},
+      "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05",
+      "deleted": false,
+      "pending": false
+    }
+  ],
+  "num_items": 2
+}

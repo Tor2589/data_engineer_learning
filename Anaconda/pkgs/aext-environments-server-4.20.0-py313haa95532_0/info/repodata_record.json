@@ -1,0 +1,27 @@
+{
+  "arch": "x86_64",
+  "build": "py313haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "aext-shared 4.20.0.*",
+    "anaconda-auth >=0.7.1",
+    "jupyter_server >=1.6,<3",
+    "jupyterlab >=4.0.9,<5",
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "fn": "aext-environments-server-4.20.0-py313haa95532_0.conda",
+  "license": "LicenseRef-Proprietary",
+  "license_family": "Other",
+  "md5": "63e585e12d5e9a3bec5b1200d0c318b9",
+  "name": "aext-environments-server",
+  "platform": "win32",
+  "sha256": "3ac6d6203aadb438d5aabf85f3732174513dfe4205e8b645a556aaf474a2e321",
+  "size": 34575,
+  "subdir": "win-64",
+  "timestamp": 1746560483000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/aext-environments-server-4.20.0-py313haa95532_0.conda",
+  "version": "4.20.0"
+}

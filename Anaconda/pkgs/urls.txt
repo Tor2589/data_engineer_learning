@@ -1,0 +1,17 @@
+https://repo.anaconda.com/pkgs/main/win-64/sentry-sdk-2.18.0-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/alembic-1.16.2-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/aext-project-filebrowser-server-4.20.0-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/aext-core-4.20.0-py313haa95532_jl4_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/mako-1.2.3-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/certifi-2025.7.14-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/aext-share-notebook-4.20.0-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/aext-panels-server-4.20.0-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/nb_conda_kernels-2.5.2-py313haa95532_1.conda
+https://repo.anaconda.com/pkgs/main/win-64/aext-shared-4.20.0-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/aext-panels-4.20.0-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/aext-environments-server-4.20.0-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/aext-assistant-server-4.20.0-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/aext-core-server-4.20.0-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/aext-share-notebook-server-4.20.0-py313haa95532_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/aext-assistant-4.20.0-py313haa95532_jl4_0.conda
+https://repo.anaconda.com/pkgs/main/win-64/anaconda-toolbox-4.20.0-py313haa95532_1.conda

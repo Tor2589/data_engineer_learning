@@ -1,0 +1,120 @@
+{
+  "arch": "x86_64",
+  "build": "h3d04722_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [
+    "libwebp 1.3.2"
+  ],
+  "depends": [
+    "vc >=14.2,<15.0a0",
+    "vs2015_runtime >=14.29.30133,<15.0a0"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\libwebp-base-1.3.2-h3d04722_1",
+  "files": [
+    "Library/WebP/cmake/WebPConfig.cmake",
+    "Library/WebP/cmake/WebPConfigVersion.cmake",
+    "Library/WebP/cmake/WebPTargets-release.cmake",
+    "Library/WebP/cmake/WebPTargets.cmake",
+    "Library/bin/libsharpyuv.dll",
+    "Library/bin/libwebp.dll",
+    "Library/bin/libwebpdecoder.dll",
+    "Library/bin/libwebpdemux.dll",
+    "Library/bin/libwebpmux.dll",
+    "Library/include/webp/decode.h",
+    "Library/include/webp/demux.h",
+    "Library/include/webp/encode.h",
+    "Library/include/webp/mux.h",
+    "Library/include/webp/mux_types.h",
+    "Library/include/webp/sharpyuv/sharpyuv.h",
+    "Library/include/webp/sharpyuv/sharpyuv_csp.h",
+    "Library/include/webp/types.h",
+    "Library/lib/libsharpyuv.lib",
+    "Library/lib/libwebp.lib",
+    "Library/lib/libwebpdecoder.lib",
+    "Library/lib/libwebpdemux.lib",
+    "Library/lib/libwebpmux.lib",
+    "Library/lib/pkgconfig/libsharpyuv.pc",
+    "Library/lib/pkgconfig/libwebp.pc",
+    "Library/lib/pkgconfig/libwebpdecoder.pc",
+    "Library/lib/pkgconfig/libwebpdemux.pc",
+    "Library/lib/pkgconfig/libwebpmux.pc"
+  ],
+  "fn": "libwebp-base-1.3.2-h3d04722_1.conda",
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\libwebp-base-1.3.2-h3d04722_1",
+    "type": 1
+  },
+  "md5": "50fd9000dc3ce537670a757e12397918",
+  "name": "libwebp-base",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\libwebp-base-1.3.2-h3d04722_1.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Library/WebP/cmake/WebPTargets.cmake",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "prefix_placeholder": "C:/b/abs_4b6rj_smlg/croot/libwebp-base_1729160014246/_h_env",
+        "sha256": "fd66b70498292df2f0c7fa2141fae770584019b4ae5f310343e123e14e5981dc",
+        "sha256_in_prefix": "7398345da0c19251891d7ea767546699ee0812da3d4af25cb26cb7fb83678253",
+        "size_in_bytes": 5122
+      },
+      {
+        "_path": "Library/lib/pkgconfig/libsharpyuv.pc",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "prefix_placeholder": "C:/b/abs_4b6rj_smlg/croot/libwebp-base_1729160014246/_h_env",
+        "sha256": "64ea81097452b0e8036034ea0e9d2b51c611322776505c544bd0d42121dc783f",
+        "sha256_in_prefix": "da4075414013c458451af6223cfb9cf977a752525fbf25f6c16ecf4f10347596",
+        "size_in_bytes": 328
+      },
+      {
+        "_path": "Library/lib/pkgconfig/libwebp.pc",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "prefix_placeholder": "C:/b/abs_4b6rj_smlg/croot/libwebp-base_1729160014246/_h_env",
+        "sha256": "c2088a6050604debb9a94bb6b72fed074a655411913e4ec5be67560188edda43",
+        "sha256_in_prefix": "93aefb57c08b328bb8034b2ddf36ef8909da6fbec2b978d5d7273de09ee8f1cc",
+        "size_in_bytes": 343
+      },
+      {
+        "_path": "Library/lib/pkgconfig/libwebpdecoder.pc",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "prefix_placeholder": "C:/b/abs_4b6rj_smlg/croot/libwebp-base_1729160014246/_h_env",
+        "sha256": "cedbd1dea46cecd4dbfa4b1a069a66189108c1d1eabe83eb69d4e208c98ecdda",
+        "sha256_in_prefix": "6b419f94a7676df4b908f018c017a3534bfa3b972d1e87a08405eb5243439faa",
+        "size_in_bytes": 340
+      },
+      {
+        "_path": "Library/lib/pkgconfig/libwebpdemux.pc",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "prefix_placeholder": "C:/b/abs_4b6rj_smlg/croot/libwebp-base_1729160014246/_h_env",
+        "sha256": "506292be3f81443d4f164576bb88f91fc0c26904703c8487cc1297c689b2ab31",
+        "sha256_in_prefix": "c728115f48ec1b62edfc766163747b30c993690d9029ba6d08e7f02dbe6d338b",
+        "size_in_bytes": 358
+      },
+      {
+        "_path": "Library/lib/pkgconfig/libwebpmux.pc",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "prefix_placeholder": "C:/b/abs_4b6rj_smlg/croot/libwebp-base_1729160014246/_h_env",
+        "sha256": "309506902d7f60dcb6352bf74a144036dd749e98487bfef34855b08d20748219",
+        "sha256_in_prefix": "79e793de8cb326bc304932c606eafea4c09b2c3b21c005eb046a9e01c64240ff",
+        "size_in_bytes": 375
+      }
+    ],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::libwebp-base==1.3.2=h3d04722_1[md5=50fd9000dc3ce537670a757e12397918]",
+  "sha256": "e67b30aa733eb0b4a95db9c19831852027610508e796eda33c9f21a13697ec2e",
+  "size": 309944,
+  "subdir": "win-64",
+  "timestamp": 1729160123000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/libwebp-base-1.3.2-h3d04722_1.conda",
+  "version": "1.3.2"
+}

@@ -1,0 +1,47 @@
+{
+  "arch": "x86_64",
+  "build": "py313h827c3e9_2",
+  "build_number": 2,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "mkl >=2023.1.0,<2024.0a0",
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313",
+    "vc >=14.2,<15.0a0",
+    "vs2015_runtime >=14.29.30133,<15.0a0"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\mkl-service-2.4.0-py313h827c3e9_2",
+  "files": [
+    "Lib/site-packages/mkl/__init__.py",
+    "Lib/site-packages/mkl/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/mkl/_mklinit.cp313-win_amd64.pyd",
+    "Lib/site-packages/mkl/_py_mkl_service.cp313-win_amd64.pyd",
+    "Lib/site-packages/mkl_service-2.4.0-py3.13.egg-info/PKG-INFO",
+    "Lib/site-packages/mkl_service-2.4.0-py3.13.egg-info/SOURCES.txt",
+    "Lib/site-packages/mkl_service-2.4.0-py3.13.egg-info/dependency_links.txt",
+    "Lib/site-packages/mkl_service-2.4.0-py3.13.egg-info/top_level.txt"
+  ],
+  "fn": "mkl-service-2.4.0-py313h827c3e9_2.conda",
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\mkl-service-2.4.0-py313h827c3e9_2",
+    "type": 1
+  },
+  "md5": "e8c6ccf01266f5ff3e6cef224146a5f0",
+  "name": "mkl-service",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\mkl-service-2.4.0-py313h827c3e9_2.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::mkl-service==2.4.0=py313h827c3e9_2[md5=e8c6ccf01266f5ff3e6cef224146a5f0]",
+  "sha256": "69b1ded592230a1a8c9e37ea8347495f3ce8c56126eb4c6e3fa4256561d4ef32",
+  "size": 65420,
+  "subdir": "win-64",
+  "timestamp": 1736371005000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/mkl-service-2.4.0-py313h827c3e9_2.conda",
+  "version": "2.4.0"
+}

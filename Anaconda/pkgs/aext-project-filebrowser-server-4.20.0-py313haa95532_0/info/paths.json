@@ -1,0 +1,461 @@
+{
+  "paths": [
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server-4.20.0.dist-info/INSTALLER",
+      "path_type": "hardlink",
+      "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+      "size_in_bytes": 5
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server-4.20.0.dist-info/METADATA",
+      "path_type": "hardlink",
+      "sha256": "24098022590a8a7a0e9dcaa89dcb857b6be6e255ceca81f16f4432fb0cea9c88",
+      "size_in_bytes": 6338
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server-4.20.0.dist-info/RECORD",
+      "path_type": "hardlink",
+      "sha256": "5ab125eb5369336d97a2a3b88d4352b3052d533f216fbc7848dd7a63b54afd67",
+      "size_in_bytes": 7756
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server-4.20.0.dist-info/REQUESTED",
+      "path_type": "hardlink",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_in_bytes": 0
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server-4.20.0.dist-info/WHEEL",
+      "path_type": "hardlink",
+      "sha256": "aad0b0a12256807936d52d4a6f88a1773236ae527564a688bab4e3fe780e8724",
+      "size_in_bytes": 87
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server-4.20.0.dist-info/direct_url.json",
+      "path_type": "hardlink",
+      "sha256": "938eb6be01fddb9d0779b602b9bcc308e92e65194e8245114f73d371e7a8f724",
+      "size_in_bytes": 143
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server-4.20.0.dist-info/licenses/LICENSE",
+      "path_type": "hardlink",
+      "sha256": "281e899162ba11a8ff6b34e48475f45785b1965f97d24f2328ca61d5fde8d4f3",
+      "size_in_bytes": 432
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/__about__.py",
+      "path_type": "hardlink",
+      "sha256": "aa3ee0fd01a620ee3289b04b9cf38372e75525d32dd7d507751467082fa86c9a",
+      "size_in_bytes": 101
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/__init__.py",
+      "path_type": "hardlink",
+      "sha256": "4e670eefca9a8885ee1942229085bbb661c042a6fef6d2cd8b663e7d83b94eb4",
+      "size_in_bytes": 1021
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/__pycache__/__about__.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "07de7046e992eab1062cf7d31fbd70d7dfab4958807ad4bdec440a9bde2b9182",
+      "size_in_bytes": 186
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/__pycache__/__init__.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "576f688e95189b6fc1f67555e26a54de3fd4ba999d2d5eabed7fcc579bed9b93",
+      "size_in_bytes": 1090
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/__pycache__/consts.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "e87d9db5810cec958cf7998a4dd0a06ca7cc734a74abb6c09d32083e9decefdd",
+      "size_in_bytes": 7336
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/__pycache__/exceptions.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "5c60be7928b591970f440f8b40a7e63852985578d7bfc4e901392d648b33156a",
+      "size_in_bytes": 13867
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/__pycache__/handlers.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "0fa91f32af3847e203db82d08cd33eef4b6df8f3978664b59b7e9d99982f19b6",
+      "size_in_bytes": 69823
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/__pycache__/metrics.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "153fcb1d560dae624c80f739c254ba87ec60a9097454192d965c9b2082bc8550",
+      "size_in_bytes": 3400
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/__pycache__/migrations.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "c834a81110f6d756255e8f841e00b1b75c341116fc095ed28c937534060e5ecb",
+      "size_in_bytes": 11243
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/__pycache__/project_setup.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "42f64673d679e3af9e343c337be3a50183989db854af6e600b3b49659387778c",
+      "size_in_bytes": 3191
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/__pycache__/request_utils.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "f6834231098c1e7712135bf716dbfb25a1c413e0bf0a04c28a1cc3f2c602f8ff",
+      "size_in_bytes": 3509
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/__pycache__/utils.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "b5daaf754fcd13f042cefe2543a7c8edb4ed84c0bfb775bad094bbcd2f49257b",
+      "size_in_bytes": 24671
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/__pycache__/env.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "2d979151d3cdb3e3f9c92386b04b7080f36f13bb7236ff1ed7509d92d9be6330",
+      "size_in_bytes": 2648
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/env.py",
+      "path_type": "hardlink",
+      "sha256": "9e611839293932ca659dc44c893169b4b3caf4bd642075bf914789313e289c1d",
+      "size_in_bytes": 2194
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/script.py.mako",
+      "path_type": "hardlink",
+      "sha256": "304a8bfb6a804e5493f5300e79882c70c9f5bb2e87512f4d16f0e097dddd323f",
+      "size_in_bytes": 635
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/versions/5bf343fa9dab_create_projects_table.py",
+      "path_type": "hardlink",
+      "sha256": "fe6d25e2d38c86a27c2b1db2515128d01658e902fe549a1894df94dcafe82659",
+      "size_in_bytes": 683
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/versions/__pycache__/5bf343fa9dab_create_projects_table.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "7096dc18f19670667a9f86c5f316f910bc23c31468a1e7ddb4a60991d1bdecb8",
+      "size_in_bytes": 1452
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/versions/__pycache__/a4d46f4a8a45_add_owner_proj_name_to_projects_table.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "c6b8d06f8b01e86cddc3b0d9bb3741d07ef5c1e0d27cfe24cf219dc9571e8c83",
+      "size_in_bytes": 2481
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/versions/__pycache__/c930b5c15df9_add_environment_column_to_projects.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "3b26aa41dc8b734359617f4115356bf226024f167435f92af9c84221bbb89934",
+      "size_in_bytes": 1365
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/versions/__pycache__/de8ce1570882_change_id_type_from_int_to_str.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "2b223b52eb4153e52d28076960a747361437ad3fd78253c9545bd021846c741e",
+      "size_in_bytes": 2920
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/versions/__pycache__/f7595b4621e2_add_tags_column_to_projects_table.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "776906e961ecc23c62f142458ebdeb79c93aa67fd87b21b550ccd298619dd64c",
+      "size_in_bytes": 1337
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/versions/a4d46f4a8a45_add_owner_proj_name_to_projects_table.py",
+      "path_type": "hardlink",
+      "sha256": "efbb925edaf420b68887e658ac60510df89119f6eea10cdcb14a97c2dc00dc6b",
+      "size_in_bytes": 1709
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/versions/c930b5c15df9_add_environment_column_to_projects.py",
+      "path_type": "hardlink",
+      "sha256": "208c4633d4fefc530a93e7803a27646bf0211a3d7622cc3b2e5db9a33db0b92a",
+      "size_in_bytes": 669
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/versions/de8ce1570882_change_id_type_from_int_to_str.py",
+      "path_type": "hardlink",
+      "sha256": "a4f4fad019056671dde4a8b874cbe8fbda1f3be6d47b20b489eeed28a1859e59",
+      "size_in_bytes": 2476
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/alembic/versions/f7595b4621e2_add_tags_column_to_projects_table.py",
+      "path_type": "hardlink",
+      "sha256": "38ffcaab89e67d8c344a43447bb227a11812dcc83b195c8234ce6e3871c687e1",
+      "size_in_bytes": 630
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/clients/__pycache__/base.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "47f6174a121a9eafaf6b89c02fa5b04a56972c9c2a351b29852994372c35fa13",
+      "size_in_bytes": 8050
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/clients/__pycache__/http.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "a0ac548442dfa6e45828ee1bc47b2a434148eb52b1c5adca64e3f6fe36b35bae",
+      "size_in_bytes": 14867
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/clients/base.py",
+      "path_type": "hardlink",
+      "sha256": "5f79890d67b0dfa072b0a9eeff8ab44fcea4e882490b09bdb8037f7f877eb9fb",
+      "size_in_bytes": 6469
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/clients/http.py",
+      "path_type": "hardlink",
+      "sha256": "ec671b2233dfde52f5c63a6fa625619eed17418831d3842c0f3b637168ea341c",
+      "size_in_bytes": 13029
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/consts.py",
+      "path_type": "hardlink",
+      "sha256": "06c4a34b47e74ccb385d869ebbdd2e1c5a7aa165fa0b301573b5f34b6eedf601",
+      "size_in_bytes": 4348
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/data_migrations/__init__.py",
+      "path_type": "hardlink",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_in_bytes": 0
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/data_migrations/__pycache__/__init__.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "92fbfff3808eaeb84116a692ac5de3c850f1810a2e8972094b737c8c130c528d",
+      "size_in_bytes": 174
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/data_migrations/__pycache__/projects_files_migration.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "3e06ee3d2c21679c2356ec1e0362c8582ac8133033274418b3cb7491d2bfb547",
+      "size_in_bytes": 2806
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/data_migrations/projects_files_migration.py",
+      "path_type": "hardlink",
+      "sha256": "fc872960c919943f0ae12c93301dfb88217ce6a25b8b5adbe1e4517083f6efed",
+      "size_in_bytes": 2054
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/exceptions.py",
+      "path_type": "hardlink",
+      "sha256": "c35088d91876b4bf4eb8597b19d656dbcc2655ecacdedaa99f690195e25f12ae",
+      "size_in_bytes": 7344
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/handlers.py",
+      "path_type": "hardlink",
+      "sha256": "f4963d9a471bcb5ccc505077b2acf90c361a580c44b1c2385a3e28529616ec72",
+      "size_in_bytes": 54546
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/metrics.py",
+      "path_type": "hardlink",
+      "sha256": "7b004822d9a060a5262d9f0487cca754f5906d397b849aba1dcb76c8f658eea9",
+      "size_in_bytes": 2696
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/migrations.py",
+      "path_type": "hardlink",
+      "sha256": "b7bbf2cf0f6038138dfe97bb6e03d4304d1d42bca53741e421796644b684fc4d",
+      "size_in_bytes": 6430
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/mocks/pull_all.json",
+      "path_type": "hardlink",
+      "sha256": "4b505b7c32b9cf7c09230d122c4c60b20d85d042b0fcf1d195c0946a63065c90",
+      "size_in_bytes": 2237
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/mocks/pull_one.json",
+      "path_type": "hardlink",
+      "sha256": "46229e698aede320bc92f353a999012f8545a743c0c01abbdce58309b6f22f53",
+      "size_in_bytes": 956
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/project_setup.py",
+      "path_type": "hardlink",
+      "sha256": "3b4c0d2cd829d4c3b7b249947609c9cd978866e3860419be65faf1db3a378137",
+      "size_in_bytes": 2112
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/request_utils.py",
+      "path_type": "hardlink",
+      "sha256": "173241e56a7c934ead211a4c0345760cd4cacc1f71f6857d2446bbb021a705ea",
+      "size_in_bytes": 2733
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/schemas/__init__.py",
+      "path_type": "hardlink",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_in_bytes": 0
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/schemas/__pycache__/__init__.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "faee862dc2bbb2187fa83cac2f76fa28c44b533cde79710f0e239a255ca5bf66",
+      "size_in_bytes": 166
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/schemas/__pycache__/cloud_project.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "472b0d0f28a4a5979b790c71aa1c83b2d5650b06b4bbc29230563a7c438b27ec",
+      "size_in_bytes": 13886
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/schemas/__pycache__/local_project.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "a0a23b44b672f1b0dbf041496cfa27b06b886e96c44e4d1f7fc916a4716af471",
+      "size_in_bytes": 38325
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/schemas/__pycache__/organizations.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "1d4a59971dbf543e64512e11e34174c30bece84e06a749fab52e88537f7320dc",
+      "size_in_bytes": 2187
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/schemas/__pycache__/projects.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "3d35666ae7d37b16f57d3fe97c2a15cabb7f963f95f32f3c2bb36629e5ac9ad3",
+      "size_in_bytes": 1535
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/schemas/__pycache__/websocket.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "2c8c2fbd51cec139c6620d9163966a4469c62b1468b7ff7806de346f91f96374",
+      "size_in_bytes": 1406
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/schemas/cloud_project.py",
+      "path_type": "hardlink",
+      "sha256": "0edb1f0ad0137ad58600e5b65d65b2329a45511f956541ebb136a58865902c84",
+      "size_in_bytes": 8533
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/schemas/local_project.py",
+      "path_type": "hardlink",
+      "sha256": "34779e33561534ac6f160125b1a2d7071117d58aad136a9a90b9a90de3b72edc",
+      "size_in_bytes": 34011
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/schemas/organizations.py",
+      "path_type": "hardlink",
+      "sha256": "4a61edc89a60f3710ddbeee27c844551ef12e57edf6e4aa63742bc1e9b39399a",
+      "size_in_bytes": 1007
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/schemas/projects.py",
+      "path_type": "hardlink",
+      "sha256": "7a7430a26e465c0b27c2f5f6e012d0bfe19c68a0d199b6c8d52a9986164d7c67",
+      "size_in_bytes": 600
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/schemas/websocket.py",
+      "path_type": "hardlink",
+      "sha256": "136fed321dbae16f3eb67c5b4f425130b05e66fcb7c6aa661880c86a5c6a3199",
+      "size_in_bytes": 552
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/__pycache__/conflict_resolution.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "bf4c4f6721285ac5bc7f7d724d2f946d61b086b0af9fe8a9f4efbfc9d47da1ad",
+      "size_in_bytes": 5344
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/__pycache__/database.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "8749042ec8bcdc27977bcde0358b467bcb8fc10f2dda44eea144ec42b64a859d",
+      "size_in_bytes": 7311
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/__pycache__/filesystem_operations.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "14f4fdf82760530cef99fc7705eb7e837edb2d0d5d49a4086d11f82c9146c952",
+      "size_in_bytes": 5866
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/__pycache__/local_storage.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "022a546bcbc167a7c1afcf2f726da99b39f48403296496ec665de1e45052ff36",
+      "size_in_bytes": 20724
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/__pycache__/projects.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "901c02b90cc0f5a13bbd7919884e83933f70dfa4635f75a33c0bc3d80fdf0460",
+      "size_in_bytes": 32005
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/__pycache__/sync.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "f276afa3e6ed9930158d8275548dd896f31109cf7d55f5567af1ba3c0a635853",
+      "size_in_bytes": 27048
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/__pycache__/watchdog.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "52f3772cb1148145150f222cc3a20529c1a0088f69606fd31a63ae0d9c848236",
+      "size_in_bytes": 13888
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/conflict_resolution.py",
+      "path_type": "hardlink",
+      "sha256": "dcecfc40a8ee2378146cfa9cd8550acc80b9f8f5c2d2f9db3ef5b2efe89b98d9",
+      "size_in_bytes": 3606
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/database.py",
+      "path_type": "hardlink",
+      "sha256": "60b2bad2df13c2f480679ef49985669eb4d2c994d2f29969b17ae9646db81779",
+      "size_in_bytes": 4104
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/filesystem_operations.py",
+      "path_type": "hardlink",
+      "sha256": "eadd2b290a961f041cc237dff1619eba98faa10ea9f038bd4be0785c3840511c",
+      "size_in_bytes": 4152
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/local_storage.py",
+      "path_type": "hardlink",
+      "sha256": "fea5fa89e4f7d5417bd65bbbc7609ad91f286c50eefc0a059ca72f7c85fd947c",
+      "size_in_bytes": 17445
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/projects.py",
+      "path_type": "hardlink",
+      "sha256": "e37e38ac0b89f1baaabcdbac819337059c1fb356f9897be46d7007ae4e0377ba",
+      "size_in_bytes": 27704
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/sync.py",
+      "path_type": "hardlink",
+      "sha256": "5974633c24c1dc4f76efae1bd80bc663bf6862679227e3f1b63b3fe40449cc22",
+      "size_in_bytes": 22248
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/services/watchdog.py",
+      "path_type": "hardlink",
+      "sha256": "479dacd5415607fa72c5a302d58a066b7efda76028502a5a56b7d9a460ecbd4c",
+      "size_in_bytes": 10993
+    },
+    {
+      "_path": "Lib/site-packages/aext_project_filebrowser_server/utils.py",
+      "path_type": "hardlink",
+      "sha256": "6d073549688ac2dcd19e0e8d2b6f8cbda3f292e2aec27047e68f14dd71833d0c",
+      "size_in_bytes": 17092
+    }
+  ],
+  "paths_version": 1
+}

@@ -1,0 +1,83 @@
+{
+  "paths": [
+    {
+      "_path": "Lib/site-packages/aext_assistant_server-4.20.0.dist-info/INSTALLER",
+      "path_type": "hardlink",
+      "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+      "size_in_bytes": 5
+    },
+    {
+      "_path": "Lib/site-packages/aext_assistant_server-4.20.0.dist-info/METADATA",
+      "path_type": "hardlink",
+      "sha256": "329dfff7c29972da75b50a18d83c4d00fc6009dea9c2925527359e85a1f2a2d8",
+      "size_in_bytes": 1010
+    },
+    {
+      "_path": "Lib/site-packages/aext_assistant_server-4.20.0.dist-info/RECORD",
+      "path_type": "hardlink",
+      "sha256": "ebd1e6dc2298733971c699e060ac189b56d9f98a73bc05bb6eec10cf9ad57cc0",
+      "size_in_bytes": 1143
+    },
+    {
+      "_path": "Lib/site-packages/aext_assistant_server-4.20.0.dist-info/REQUESTED",
+      "path_type": "hardlink",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_in_bytes": 0
+    },
+    {
+      "_path": "Lib/site-packages/aext_assistant_server-4.20.0.dist-info/WHEEL",
+      "path_type": "hardlink",
+      "sha256": "aad0b0a12256807936d52d4a6f88a1773236ae527564a688bab4e3fe780e8724",
+      "size_in_bytes": 87
+    },
+    {
+      "_path": "Lib/site-packages/aext_assistant_server-4.20.0.dist-info/direct_url.json",
+      "path_type": "hardlink",
+      "sha256": "ceede2bb796240e88a5b9d4acab3f33da3aa61f3e2f1df729689c6dcf7f24c8d",
+      "size_in_bytes": 101
+    },
+    {
+      "_path": "Lib/site-packages/aext_assistant_server-4.20.0.dist-info/licenses/LICENSE",
+      "path_type": "hardlink",
+      "sha256": "281e899162ba11a8ff6b34e48475f45785b1965f97d24f2328ca61d5fde8d4f3",
+      "size_in_bytes": 432
+    },
+    {
+      "_path": "Lib/site-packages/aext_assistant_server/__about__.py",
+      "path_type": "hardlink",
+      "sha256": "aa3ee0fd01a620ee3289b04b9cf38372e75525d32dd7d507751467082fa86c9a",
+      "size_in_bytes": 101
+    },
+    {
+      "_path": "Lib/site-packages/aext_assistant_server/__init__.py",
+      "path_type": "hardlink",
+      "sha256": "a14616ff7254bd048bf3395930e05373238ef7856e3b87387bde29e039181f0c",
+      "size_in_bytes": 111
+    },
+    {
+      "_path": "Lib/site-packages/aext_assistant_server/__pycache__/__about__.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "5b3e16495ed67cc1574889884346309418d2ee0ff533613d2644bd9c08d0f210",
+      "size_in_bytes": 176
+    },
+    {
+      "_path": "Lib/site-packages/aext_assistant_server/__pycache__/__init__.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "61b2e29b6706bb436fca1ae16ad8028404d4418325f9c107ef600a2245db57d9",
+      "size_in_bytes": 194
+    },
+    {
+      "_path": "Lib/site-packages/aext_assistant_server/__pycache__/handlers.cpython-313.pyc",
+      "path_type": "hardlink",
+      "sha256": "a2155b32f4b9953e34801c82f27e38f5ada67f93e04f6ab1b03b6465a3ad8c72",
+      "size_in_bytes": 19331
+    },
+    {
+      "_path": "Lib/site-packages/aext_assistant_server/handlers.py",
+      "path_type": "hardlink",
+      "sha256": "349439e4a5bbe07b74027f25618bd2a6f2dc5de8d20e7ae4bfdbab15f41a97c8",
+      "size_in_bytes": 14532
+    }
+  ],
+  "paths_version": 1
+}

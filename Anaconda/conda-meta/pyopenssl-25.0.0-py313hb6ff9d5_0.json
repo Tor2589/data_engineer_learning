@@ -1,0 +1,60 @@
+{
+  "arch": "x86_64",
+  "build": "py313hb6ff9d5_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "cryptography >=41.0.5,<45",
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\pyopenssl-25.0.0-py313hb6ff9d5_0",
+  "files": [
+    "Lib/site-packages/OpenSSL/SSL.py",
+    "Lib/site-packages/OpenSSL/__init__.py",
+    "Lib/site-packages/OpenSSL/__pycache__/SSL.cpython-313.pyc",
+    "Lib/site-packages/OpenSSL/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/OpenSSL/__pycache__/_util.cpython-313.pyc",
+    "Lib/site-packages/OpenSSL/__pycache__/crypto.cpython-313.pyc",
+    "Lib/site-packages/OpenSSL/__pycache__/debug.cpython-313.pyc",
+    "Lib/site-packages/OpenSSL/__pycache__/rand.cpython-313.pyc",
+    "Lib/site-packages/OpenSSL/__pycache__/version.cpython-313.pyc",
+    "Lib/site-packages/OpenSSL/_util.py",
+    "Lib/site-packages/OpenSSL/crypto.py",
+    "Lib/site-packages/OpenSSL/debug.py",
+    "Lib/site-packages/OpenSSL/py.typed",
+    "Lib/site-packages/OpenSSL/rand.py",
+    "Lib/site-packages/OpenSSL/version.py",
+    "Lib/site-packages/pyOpenSSL-25.0.0.dist-info/INSTALLER",
+    "Lib/site-packages/pyOpenSSL-25.0.0.dist-info/LICENSE",
+    "Lib/site-packages/pyOpenSSL-25.0.0.dist-info/METADATA",
+    "Lib/site-packages/pyOpenSSL-25.0.0.dist-info/RECORD",
+    "Lib/site-packages/pyOpenSSL-25.0.0.dist-info/REQUESTED",
+    "Lib/site-packages/pyOpenSSL-25.0.0.dist-info/WHEEL",
+    "Lib/site-packages/pyOpenSSL-25.0.0.dist-info/direct_url.json",
+    "Lib/site-packages/pyOpenSSL-25.0.0.dist-info/top_level.txt"
+  ],
+  "fn": "pyopenssl-25.0.0-py313hb6ff9d5_0.conda",
+  "license": "Apache-2.0",
+  "license_family": "Apache",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\pyopenssl-25.0.0-py313hb6ff9d5_0",
+    "type": 1
+  },
+  "md5": "ed5140dea39f6b90bba20e94acf21982",
+  "name": "pyopenssl",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\pyopenssl-25.0.0-py313hb6ff9d5_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::pyopenssl==25.0.0=py313hb6ff9d5_0[md5=ed5140dea39f6b90bba20e94acf21982]",
+  "sha256": "b0f90853c2761642eec58b39ded7abff366482f8c08b5996519484741c610d2d",
+  "size": 122688,
+  "subdir": "win-64",
+  "timestamp": 1741344026000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/pyopenssl-25.0.0-py313hb6ff9d5_0.conda",
+  "version": "25.0.0"
+}

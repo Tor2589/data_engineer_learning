@@ -1,0 +1,1 @@
+["pytest", "requests", "ipykernel", "mock", "pip", "notebook"]

@@ -1,0 +1,54 @@
+{
+  "arch": "x86_64",
+  "build": "py313haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\aiohappyeyeballs-2.4.4-py313haa95532_0",
+  "files": [
+    "Lib/site-packages/aiohappyeyeballs-2.4.4.dist-info/INSTALLER",
+    "Lib/site-packages/aiohappyeyeballs-2.4.4.dist-info/LICENSE",
+    "Lib/site-packages/aiohappyeyeballs-2.4.4.dist-info/METADATA",
+    "Lib/site-packages/aiohappyeyeballs-2.4.4.dist-info/RECORD",
+    "Lib/site-packages/aiohappyeyeballs-2.4.4.dist-info/REQUESTED",
+    "Lib/site-packages/aiohappyeyeballs-2.4.4.dist-info/WHEEL",
+    "Lib/site-packages/aiohappyeyeballs-2.4.4.dist-info/direct_url.json",
+    "Lib/site-packages/aiohappyeyeballs/__init__.py",
+    "Lib/site-packages/aiohappyeyeballs/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/aiohappyeyeballs/__pycache__/_staggered.cpython-313.pyc",
+    "Lib/site-packages/aiohappyeyeballs/__pycache__/impl.cpython-313.pyc",
+    "Lib/site-packages/aiohappyeyeballs/__pycache__/types.cpython-313.pyc",
+    "Lib/site-packages/aiohappyeyeballs/__pycache__/utils.cpython-313.pyc",
+    "Lib/site-packages/aiohappyeyeballs/_staggered.py",
+    "Lib/site-packages/aiohappyeyeballs/impl.py",
+    "Lib/site-packages/aiohappyeyeballs/py.typed",
+    "Lib/site-packages/aiohappyeyeballs/types.py",
+    "Lib/site-packages/aiohappyeyeballs/utils.py"
+  ],
+  "fn": "aiohappyeyeballs-2.4.4-py313haa95532_0.conda",
+  "license": "PSF-2.0",
+  "license_family": "Other",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\aiohappyeyeballs-2.4.4-py313haa95532_0",
+    "type": 1
+  },
+  "md5": "fedba973c1498334cb1ce33bee767d36",
+  "name": "aiohappyeyeballs",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\aiohappyeyeballs-2.4.4-py313haa95532_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::aiohappyeyeballs==2.4.4=py313haa95532_0[md5=fedba973c1498334cb1ce33bee767d36]",
+  "sha256": "530a3c5d774837f0efd82455cc60bda8ec113cc8c75a4acb2a00835d99aea99e",
+  "size": 28482,
+  "subdir": "win-64",
+  "timestamp": 1734469487000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/aiohappyeyeballs-2.4.4-py313haa95532_0.conda",
+  "version": "2.4.4"
+}

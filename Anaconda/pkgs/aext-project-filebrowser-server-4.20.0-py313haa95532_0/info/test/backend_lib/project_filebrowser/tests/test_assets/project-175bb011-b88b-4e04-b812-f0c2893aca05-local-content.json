@@ -1,0 +1,141 @@
+{
+  "contents": [
+    {
+      "name": "txt",
+      "key": "txt",
+      "type": "directory",
+      "status": "synced",
+      "contents": [
+        {
+          "name": "test-a.txt",
+          "key": "txt/test-a.txt",
+          "type": "file",
+          "status": "synced",
+          "contents": [],
+          "details": {
+            "file_version_id": "uuid"
+          },
+          "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05"
+        }
+      ],
+      "details": null,
+      "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05"
+    },
+    {
+      "name": "images",
+      "key": "images",
+      "type": "directory",
+      "status": "unstaged",
+      "contents": [
+        {
+          "name": "jpeg",
+          "key": "images/jpeg",
+          "type": "directory",
+          "status": "unstaged",
+          "contents": [
+            {
+              "name": "image-a.jpeg",
+              "key": "images/jpeg/image-a.jpeg",
+              "type": "file",
+              "status": "unstaged",
+              "contents": [],
+              "details": {
+                "file_version_id": "uuid"
+              },
+              "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05"
+            },
+            {
+              "name": "image-b.jpeg",
+              "key": "images/jpeg/image-b.jpeg",
+              "type": "file",
+              "status": "synced",
+              "contents": [],
+              "details": {
+                "file_version_id": "uuid"
+              },
+              "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05"
+            },
+            {
+              "name": "misc",
+              "key": "images/jpeg/misc",
+              "type": "directory",
+              "status": "synced",
+              "contents": [
+                {
+                  "name": "image-c.jpeg",
+                  "key": "images/jpeg/misc/image-c.jpeg",
+                  "type": "file",
+                  "status": "synced",
+                  "contents": [],
+                  "details": {
+                    "file_version_id": "uuid"
+                  },
+                  "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05"
+                }
+              ],
+              "details": {
+                "file_version_id": "uuid"
+              },
+              "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05"
+            }
+          ],
+          "details": null,
+          "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05"
+        }
+      ],
+      "details": null,
+      "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05"
+    },
+    {
+      "name": "level1",
+      "key": "level1",
+      "type": "directory",
+      "status": "unstaged",
+      "contents": [
+        {
+          "name": "level2",
+          "key": "level1/level2",
+          "type": "directory",
+          "status": "unstaged",
+          "contents": [
+            {
+              "name": "level3",
+              "key": "level1/level2/level3",
+              "type": "directory",
+              "status": "unstaged",
+              "contents": [
+                {
+                  "name": "file-x.jpeg",
+                  "key": "level1/level2/level3/file-x.jpeg",
+                  "type": "file",
+                  "status": "unstaged",
+                  "contents": [],
+                  "details": {
+                    "file_version_id": "uuid"
+                  },
+                  "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05"
+                }
+              ],
+              "details": null,
+              "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05"
+            }
+          ],
+          "details": null,
+          "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05"
+        }
+      ],
+      "details": null,
+      "project_id": "175bb011-b88b-4e04-b812-f0c2893aca05"
+    }
+  ],
+  "created_at": "2024-04-25 09:07:43.571224",
+  "updated_at": "2024-04-25 09:07:43.571224",
+  "metadata": { "user_client": "foo", "hidden": false, "tags": [] },
+  "owner": {
+    "id": "e761da58-732e-4943-af40-5d4caba41bfe",
+    "type": "-",
+    "name": "ROMULO"
+  },
+  "title": "my pjct",
+  "name": "my-project"
+}

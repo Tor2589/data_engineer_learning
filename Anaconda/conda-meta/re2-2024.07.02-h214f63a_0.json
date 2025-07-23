@@ -1,0 +1,55 @@
+{
+  "arch": "x86_64",
+  "build": "h214f63a_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "libre2-11 2024.07.02 h5da7b33_0"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\re2-2024.07.02-h214f63a_0",
+  "files": [
+    "Library/include/re2/filtered_re2.h",
+    "Library/include/re2/re2.h",
+    "Library/include/re2/set.h",
+    "Library/include/re2/stringpiece.h",
+    "Library/lib/cmake/re2/re2Config.cmake",
+    "Library/lib/cmake/re2/re2ConfigVersion.cmake",
+    "Library/lib/cmake/re2/re2Targets-release.cmake",
+    "Library/lib/cmake/re2/re2Targets.cmake",
+    "Library/lib/pkgconfig/re2.pc",
+    "Library/lib/re2.lib"
+  ],
+  "fn": "re2-2024.07.02-h214f63a_0.conda",
+  "license": "BSD-3-Clause",
+  "license_family": "BSD",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\re2-2024.07.02-h214f63a_0",
+    "type": 1
+  },
+  "md5": "8e3b50f48d1a244d4865ceed6073fc22",
+  "name": "re2",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\re2-2024.07.02-h214f63a_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Library/lib/pkgconfig/re2.pc",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "prefix_placeholder": "C:/b/abs_d3rvfza08j/croot/re2-split_1742313281826/_h_env",
+        "sha256": "6f48e18caa8d1f1b7f3116a597280b126ccccf44ed3b56738a67fe06e3c2e32b",
+        "sha256_in_prefix": "516f7c4f9c97843199ac979f5ae4066ffa8926bcf07fa3fc8a2d842e1c1ea9dc",
+        "size_in_bytes": 577
+      }
+    ],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::re2==2024.07.02=h214f63a_0[md5=8e3b50f48d1a244d4865ceed6073fc22]",
+  "sha256": "febd58d3fafbb6403f5d6cc169d387568ce99a50c1cb439d9c75adae7f528600",
+  "size": 249558,
+  "subdir": "win-64",
+  "timestamp": 1742313461000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/re2-2024.07.02-h214f63a_0.conda",
+  "version": "2024.07.02"
+}

@@ -1,0 +1,11 @@
+prefix=D:/SagarDE/data_engineer_learning/Anaconda/Library
+exec_prefix=${prefix}
+includedir=D:/SagarDE/data_engineer_learning/Anaconda/Library/include
+libdir=D:/SagarDE/data_engineer_learning/Anaconda/Library/lib
+
+Name: Yaml-cpp
+Description: A YAML parser and emitter for C++
+Version: 0.8.0
+Requires:
+Libs: -L${libdir} -lyaml-cpp
+Cflags: -I${includedir}

@@ -1,0 +1,12 @@
+prefix=D:/SagarDE/data_engineer_learning/Anaconda/Library
+exec_prefix=D:/SagarDE/data_engineer_learning/Anaconda/Library
+libdir=D:/SagarDE/data_engineer_learning/Anaconda/Library/lib
+includedir=D:/SagarDE/data_engineer_learning/Anaconda/Library/include
+
+
+Name: libexslt
+Version: 0.8.22
+Description: EXSLT Extension library
+Requires: libxml-2.0, libxslt
+Cflags: -I${includedir}
+Libs: -L${libdir} -lexslt

@@ -1,0 +1,47 @@
+{
+  "arch": "x86_64",
+  "build": "py313haa95532_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\et_xmlfile-1.1.0-py313haa95532_1",
+  "files": [
+    "Lib/site-packages/et_xmlfile-1.1.0.dist-info/INSTALLER",
+    "Lib/site-packages/et_xmlfile-1.1.0.dist-info/METADATA",
+    "Lib/site-packages/et_xmlfile-1.1.0.dist-info/RECORD",
+    "Lib/site-packages/et_xmlfile-1.1.0.dist-info/REQUESTED",
+    "Lib/site-packages/et_xmlfile-1.1.0.dist-info/WHEEL",
+    "Lib/site-packages/et_xmlfile-1.1.0.dist-info/direct_url.json",
+    "Lib/site-packages/et_xmlfile-1.1.0.dist-info/top_level.txt",
+    "Lib/site-packages/et_xmlfile/__init__.py",
+    "Lib/site-packages/et_xmlfile/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/et_xmlfile/__pycache__/xmlfile.cpython-313.pyc",
+    "Lib/site-packages/et_xmlfile/xmlfile.py"
+  ],
+  "fn": "et_xmlfile-1.1.0-py313haa95532_1.conda",
+  "license": "MIT AND PSF-2.0",
+  "license_family": "MIT",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\et_xmlfile-1.1.0-py313haa95532_1",
+    "type": 1
+  },
+  "md5": "bea76ddb776ad05209f03646b1233f87",
+  "name": "et_xmlfile",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\et_xmlfile-1.1.0-py313haa95532_1.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::et_xmlfile==1.1.0=py313haa95532_1[md5=bea76ddb776ad05209f03646b1233f87]",
+  "sha256": "2cdd7a450a3ab16454cdec2ad097a0d7dc45080c68d3fdd842f263e174b4efa6",
+  "size": 13387,
+  "subdir": "win-64",
+  "timestamp": 1729053989000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/et_xmlfile-1.1.0-py313haa95532_1.conda",
+  "version": "1.1.0"
+}

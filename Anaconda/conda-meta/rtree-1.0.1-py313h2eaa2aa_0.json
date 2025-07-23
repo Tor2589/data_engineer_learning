@@ -1,0 +1,57 @@
+{
+  "arch": "x86_64",
+  "build": "py313h2eaa2aa_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "libspatialindex >=1.8.5",
+    "libspatialindex >=1.9.3,<1.9.4.0a0",
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\rtree-1.0.1-py313h2eaa2aa_0",
+  "files": [
+    "Lib/site-packages/Rtree-1.0.1.dist-info/INSTALLER",
+    "Lib/site-packages/Rtree-1.0.1.dist-info/LICENSE.txt",
+    "Lib/site-packages/Rtree-1.0.1.dist-info/METADATA",
+    "Lib/site-packages/Rtree-1.0.1.dist-info/RECORD",
+    "Lib/site-packages/Rtree-1.0.1.dist-info/REQUESTED",
+    "Lib/site-packages/Rtree-1.0.1.dist-info/WHEEL",
+    "Lib/site-packages/Rtree-1.0.1.dist-info/direct_url.json",
+    "Lib/site-packages/Rtree-1.0.1.dist-info/top_level.txt",
+    "Lib/site-packages/rtree/__init__.py",
+    "Lib/site-packages/rtree/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/rtree/__pycache__/core.cpython-313.pyc",
+    "Lib/site-packages/rtree/__pycache__/exceptions.cpython-313.pyc",
+    "Lib/site-packages/rtree/__pycache__/finder.cpython-313.pyc",
+    "Lib/site-packages/rtree/__pycache__/index.cpython-313.pyc",
+    "Lib/site-packages/rtree/core.py",
+    "Lib/site-packages/rtree/exceptions.py",
+    "Lib/site-packages/rtree/finder.py",
+    "Lib/site-packages/rtree/index.py",
+    "Lib/site-packages/rtree/py.typed"
+  ],
+  "fn": "rtree-1.0.1-py313h2eaa2aa_0.conda",
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\rtree-1.0.1-py313h2eaa2aa_0",
+    "type": 1
+  },
+  "md5": "d6c91f5b5049cc2ede7e3ca3797fbe42",
+  "name": "rtree",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\rtree-1.0.1-py313h2eaa2aa_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::rtree==1.0.1=py313h2eaa2aa_0[md5=d6c91f5b5049cc2ede7e3ca3797fbe42]",
+  "sha256": "4374a5f1982512079c7bddb49df98c6220ffc34c7a1ce25fdb49519957134c9e",
+  "size": 62907,
+  "subdir": "win-64",
+  "timestamp": 1729056469000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/rtree-1.0.1-py313h2eaa2aa_0.conda",
+  "version": "1.0.1"
+}

@@ -1,0 +1,13 @@
+prefix=D:/SagarDE/data_engineer_learning/Anaconda/Library
+exec_prefix=D:/SagarDE/data_engineer_learning/Anaconda/Library
+libdir=D:/SagarDE/data_engineer_learning/Anaconda/Library/lib
+sharedlibdir=D:/SagarDE/data_engineer_learning/Anaconda/Library/lib
+includedir=D:/SagarDE/data_engineer_learning/Anaconda/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

@@ -1,0 +1,47 @@
+{
+  "arch": "x86_64",
+  "build": "py313h827c3e9_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.13,<3.14.0a0",
+    "python_abi 3.13.* *_cp313",
+    "vc >=14.2,<15.0a0",
+    "vs2015_runtime >=14.29.30133,<15.0a0"
+  ],
+  "extracted_package_dir": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\ruamel.yaml.clib-0.2.12-py313h827c3e9_0",
+  "files": [
+    "Lib/site-packages/_ruamel_yaml.cp313-win_amd64.pyd",
+    "Lib/site-packages/ruamel.yaml.clib-0.2.12.dist-info/INSTALLER",
+    "Lib/site-packages/ruamel.yaml.clib-0.2.12.dist-info/LICENSE",
+    "Lib/site-packages/ruamel.yaml.clib-0.2.12.dist-info/METADATA",
+    "Lib/site-packages/ruamel.yaml.clib-0.2.12.dist-info/RECORD",
+    "Lib/site-packages/ruamel.yaml.clib-0.2.12.dist-info/REQUESTED",
+    "Lib/site-packages/ruamel.yaml.clib-0.2.12.dist-info/WHEEL",
+    "Lib/site-packages/ruamel.yaml.clib-0.2.12.dist-info/direct_url.json",
+    "Lib/site-packages/ruamel.yaml.clib-0.2.12.dist-info/top_level.txt"
+  ],
+  "fn": "ruamel.yaml.clib-0.2.12-py313h827c3e9_0.conda",
+  "license": "MIT",
+  "license_family": "MIT",
+  "link": {
+    "source": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\ruamel.yaml.clib-0.2.12-py313h827c3e9_0",
+    "type": 1
+  },
+  "md5": "89a87bf6c6bfb53d3cac0ff14f0354c2",
+  "name": "ruamel.yaml.clib",
+  "package_tarball_full_path": "D:\\SagarDE\\data_engineer_learning\\Anaconda\\pkgs\\ruamel.yaml.clib-0.2.12-py313h827c3e9_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "platform": "win32",
+  "requested_spec": "defaults/win-64::ruamel.yaml.clib==0.2.12=py313h827c3e9_0[md5=89a87bf6c6bfb53d3cac0ff14f0354c2]",
+  "sha256": "b24991687c7a185558b5412618aff3c3df446eb524c542cfea5ec80692155bd4",
+  "size": 127748,
+  "subdir": "win-64",
+  "timestamp": 1745937520000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/ruamel.yaml.clib-0.2.12-py313h827c3e9_0.conda",
+  "version": "0.2.12"
+}
